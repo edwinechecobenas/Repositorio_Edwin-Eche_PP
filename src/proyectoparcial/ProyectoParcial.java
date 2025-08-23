@@ -8,24 +8,24 @@ public class ProyectoParcial {
     public static void main(String[] args) {
         
         //Declarando variables
-       String Empleado;
-       double tarifaH,S_bruto,Desc_onp,S_Neto,horasT;       
+       String Trabajador;
+       double H_tarifa,Sueldo_B,ONP,Sueldo_N,Total_H;       
        //Ingreso de Datos
        Scanner lectura =new Scanner(System.in);
        System.out.print("Ingrese Nombre del empleado: ");
-       Empleado =lectura.next();
+       Trabajador =lectura.next();
        System.out.print("Ingrese Tarifa horas: ");
-       tarifaH =lectura.nextDouble();
+       H_tarifa =lectura.nextDouble();
        System.out.print("Ingrese Horas Trabajadas: ");
-       horasT =lectura.nextDouble();
+       Total_H =lectura.nextDouble();
        //Operaciones
-       S_bruto=horasT*tarifaH;
-       Desc_onp=S_bruto*0.13;
-       S_Neto =S_bruto-Desc_onp; 
+       Sueldo_B=Total_H*H_tarifa;
+       ONP=Sueldo_B*0.13;
+       Sueldo_N=Sueldo_B-ONP; 
        // Salida       
-       System.out.println("El Sueldo Bruto es: " + S_bruto);
-       System.out.println("El Descuento de ONP es: " + Desc_onp);
-       System.out.println("El Sueldo Neto es: " + S_Neto);
+       System.out.println("El Sueldo Bruto es: " + Sueldo_B);
+       System.out.println("El Descuento de ONP es: " + ONP);
+       System.out.println("El Sueldo Neto es: " + Sueldo_N);
     }
     
 }
